@@ -1,0 +1,2 @@
+# WLAN-Adressen der Handys, eine pro Zeile. Kopieren nach phones.txt
+# aa:bb:cc:dd:ee:ff  # mein Handy

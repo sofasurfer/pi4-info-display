@@ -1,0 +1,5 @@
+phones.txt
+*.bak*
+__pycache__/
+.DS_Store
+._*

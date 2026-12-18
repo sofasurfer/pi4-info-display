@@ -1,0 +1,13 @@
+[Unit]
+Description=Fan Control
+After=multi-user.target
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/usr/bin/python3 /home/pi/scripts/fancontrol.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
