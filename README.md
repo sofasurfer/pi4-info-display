@@ -27,4 +27,14 @@ Welche Seiten laufen und in welcher Reihenfolge, steht in der Liste `PAGES` in `
 
 ## Lüfter
 
-`fancontrol.py` schaltet den Lüfter an GPIO 21 ein, sobald die CPU wärmer als 36 °C ist. Dazu gehört `fancontrol.service`.
+`fancontrol.py` schaltet den Lüfter an GPIO 21 ab 40 °C ein und unter 36 °C wieder aus. Dazwischen bleibt er, wie er ist. Dazu gehört `fancontrol.service`.
+
+## Stresstest
+
+`stresstest_cpu.py` lastet die CPU aus und zeigt Temperatur, Takt und Drosselung. Ab 80 °C bricht es ab.
+
+```
+./stresstest_cpu.py          # 2 Minuten, alle Kerne
+./stresstest_cpu.py 300      # 5 Minuten
+./stresstest_cpu.py 60 -k 2  # 1 Minute, nur 2 Kerne
+```
